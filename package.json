@@ -42,5 +42,13 @@
     "overrides": {
       "tailwindcss": "^3.4.19"
     }
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@prisma/client": "^6.19.2",
+    "better-sqlite3": "^12.8.0",
+    "nanoid": "^5.1.7",
+    "prisma": "^6.19.2",
+    "tsup": "^8.5.1"
   }
 }

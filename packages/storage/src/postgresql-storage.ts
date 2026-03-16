@@ -1,4 +1,5 @@
-import { PrismaClient, Prisma } from '@prisma/client';
+import pkg from '@prisma/client';
+const { PrismaClient, Prisma } = pkg;
 import { nanoid } from 'nanoid';
 import {
   type IStorage,

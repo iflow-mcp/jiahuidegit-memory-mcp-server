@@ -3,17 +3,11 @@ import { defineConfig } from 'tsup';
 export default defineConfig({
   entry: ['src/index.ts'],
   format: ['esm'],
-  dts: true,
+  dts: false,
   clean: true,
-  sourcemap: true,
-  // 打包内部依赖，不打包外部依赖
+  sourcemap: false,
   noExternal: ['@emp/core', '@emp/storage'],
-  external: [
-    '@modelcontextprotocol/sdk',
-    'better-sqlite3',
-    'nanoid',
-    '@prisma/client',  // PostgreSQL 存储依赖
-  ],
+  external: ['@prisma/client', '@modelcontextprotocol/sdk', 'better-sqlite3', 'nanoid'],
   banner: {
     js: '#!/usr/bin/env node',
   },
